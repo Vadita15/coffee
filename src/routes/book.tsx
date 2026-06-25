@@ -44,7 +44,7 @@ function BookPage() {
     }
     setErrors({});
     // In a real build, post to server / send to WhatsApp.
-    const phone = "919876543210";
+    const phone = "918826920615";
     const msg = encodeURIComponent(
       `New reservation:\nName: ${result.data.name}\nPhone: ${result.data.phone}\nGuests: ${result.data.guests}\nDate: ${result.data.date} ${result.data.time}\nNotes: ${result.data.notes || "—"}`
     );

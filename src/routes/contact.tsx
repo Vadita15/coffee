@@ -14,7 +14,7 @@ export const Route = createFileRoute("/contact")({
 });
 
 function ContactPage() {
-  const phone = "919876543210";
+  const phone = "918826920615";
   const waMsg = encodeURIComponent("Hi! I'd like to know more about The Coffee Concept.");
   return (
     <>
