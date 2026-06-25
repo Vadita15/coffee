@@ -49,7 +49,7 @@ function Home() {
               <Coffee className="h-3 w-3" /> Est. Jabalpur
             </span>
             <h1 className="mt-6 font-serif text-5xl leading-[1.05] md:text-7xl">
-              Slow coffee.<br/>
+              Fast coffee.<br/>
               <span className="italic text-[var(--gold)]">Quiet moments.</span>
             </h1>
             <p className="mt-6 max-w-md text-base text-[var(--cream)]/75 md:text-lg">
